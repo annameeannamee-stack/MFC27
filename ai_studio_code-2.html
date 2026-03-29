@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wildnis & Sterne | Schwarzwald Wochenende</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --sage-green: #e9f0e6;
+            --dark-forest: #1a2e2a;
+        }
+        body { font-family: 'Inter', sans-serif; background-color: var(--sage-green); color: var(--dark-forest); scroll-behavior: smooth; }
+        h1, h2 { font-family: 'Playfair Display', serif; }
+        
+        .hero-btn { border-radius: 50px; transition: all 0.3s ease; }
+        
+        /* Card Styles & Hover Animation */
+        .card-outline { 
+            border: 1px solid rgba(255,255,255,0.1); 
+            border-radius: 20px;
+            background: rgba(255,255,255,0.03);
+            position: relative;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        
+        .card-outline:hover {
+            transform: translateY(-10px);
+            background: rgba(255,255,255,0.08);
+            border-color: rgba(255,255,255,0.4);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .card-tab {
+            position: absolute;
+            top: -15px;
+            left: 20px;
+            background: var(--dark-forest);
+            padding: 0 10px;
+            font-size: 0.8rem;
+            border: 1px solid rgba(255,255,255,0.2);
+            border-bottom: none;
+            border-radius: 8px 8px 0 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <nav class="flex justify-between items-center px-6 md:px-10 py-6">
+        <div class="text-2xl font-bold tracking-tighter">Wildnis.</div>
+        <div class="hidden md:flex gap-8 bg-white/40 backdrop-blur-md px-8 py-2 rounded-full border border-white/20 text-sm">
+            <a href="#story" class="hover:opacity-60 transition-opacity">Story</a>
+            <a href="#vorteile" class="hover:opacity-60 transition-opacity">Details</a>
+            <a href="#anmeldung" class="hover:opacity-60 transition-opacity">Anmeldung</a>
+        </div>
+        <a href="#anmeldung" class="bg-[#1a2e2a] text-white px-6 py-2 rounded-full text-sm hover:bg-black transition-colors">Platz sichern ↗</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="text-center px-4 pt-16 pb-10">
+        <h1 class="text-4xl md:text-7xl mb-6 max-w-4xl mx-auto leading-tight">
+            Ein Wochenende unter Sternen im Schwarzwald.
+        </h1>
+        <p class="text-lg opacity-80 max-w-xl mx-auto mb-10">
+            Tiefe Wälder, klare Nächte. Kein Empfang, keine E-Mails, nur das Knistern des Lagerfeuers und gute Gesellschaft.
+        </p>
+        <div class="flex flex-col md:flex-row justify-center gap-4">
+            <a href="#anmeldung" class="bg-[#1a2e2a] text-white px-8 py-4 hero-btn flex items-center justify-center gap-2 hover:bg-black shadow-lg">
+                Jetzt anmelden <span class="bg-white/20 rounded-full w-6 h-6 flex items-center justify-center">↗</span>
+            </a>
+            <a href="#vorteile" class="border border-dark-forest/20 px-8 py-4 hero-btn flex items-center justify-center gap-2 hover:bg-white/50">
+                Programm ansehen <span class="bg-dark-forest text-white rounded-full w-6 h-6 flex items-center justify-center">▶</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Main Image (Schwarzwald Look) -->
+    <div class="max-w-6xl mx-auto px-4 mb-24">
+        <div class="h-[300px] md:h-[600px] w-full bg-cover bg-center rounded-[30px] md:rounded-[40px] shadow-2xl" style="background-image: url('https://images.unsplash.com/photo-1448375240586-882707db888b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80');"></div>
+    </div>
+
+    <!-- Story Section -->
+    <section id="story" class="max-w-3xl mx-auto px-6 py-20 text-center">
+        <h2 class="text-3xl md:text-4xl mb-8">Warum wir das machen</h2>
+        <p class="text-lg md:text-xl leading-relaxed opacity-90">
+            Wir haben vergessen, wie sich echte Stille anfühlt. Unser Wochenende im Schwarzwald ist kein klassischer Urlaub – es ist ein Reset. Wir wandern gemeinsam durch dichte Tannenwälder, kochen über offenem Feuer und tauschen Geschichten aus. Einfach mal wieder "echt" sein.
+        </p>
+    </section>
+
+    <!-- Vorteile Cards -->
+    <section id="vorteile" class="bg-[#1a2e2a] text-white py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="mb-16">
+                <span class="text-sm opacity-60 uppercase tracking-widest">Ablauf & Benefits</span>
+                <h2 class="text-3xl md:text-4xl mt-4">Was dich erwartet</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-12">
+                <!-- Card 1 -->
+                <div class="card-outline p-10 pt-16 cursor-default">
+                    <div class="card-tab">/ 01</div>
+                    <div class="mb-8 text-5xl">🌲</div>
+                    <h3 class="text-2xl mb-4">Schwarzwald Pur</h3>
+                    <p class="opacity-60 font-light">Zelte unter riesigen Tannen, weit abseits von überfüllten Tourismus-Spots.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card-outline p-10 pt-16 cursor-default">
+                    <div class="card-tab">/ 02</div>
+                    <div class="mb-8 text-5xl">🔥</div>
+                    <h3 class="text-2xl mb-4">Outdoor Kitchen</h3>
+                    <p class="opacity-60 font-light">Gemeinsames Kochen am Lagerfeuer. Frisch, regional und über der Glut zubereitet.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="card-outline p-10 pt-16 cursor-default">
+                    <div class="card-tab">/ 03</div>
+                    <div class="mb-8 text-5xl">✨</div>
+                    <h3 class="text-2xl mb-4">Deep Focus</h3>
+                    <p class="opacity-60 font-light">Geführte Sternbeobachtung und Achtsamkeits-Sessions im Morgengrauen.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Anmeldung -->
+    <section id="anmeldung" class="py-24 px-6 max-w-4xl mx-auto">
+        <div class="bg-white rounded-[30px] md:rounded-[40px] p-8 md:p-12 shadow-xl border border-black/5">
+            <h2 class="text-3xl md:text-4xl mb-4 text-center">Bist du dabei?</h2>
+            <p class="text-center mb-10 opacity-70">Sichere dir einen der 15 limitierten Plätze für das Wochenende vom 12. - 14. September.</p>
+            
+            <!-- FORMULAR HINWEIS: Ersetze 'DEINE_ID' später durch deine Formspree-ID -->
+            <form action="https://formspree.io/f/DEINE_ID" method="POST" class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm mb-2 opacity-60">Name</label>
+                        <input type="text" name="name" required class="w-full border-b border-black/10 py-3 focus:outline-none focus:border-black bg-transparent" placeholder="Dein Name">
+                    </div>
+                    <div>
+                        <label class="block text-sm mb-2 opacity-60">E-Mail</label>
+                        <input type="email" name="email" required class="w-full border-b border-black/10 py-3 focus:outline-none focus:border-black bg-transparent" placeholder="hallo@beispiel.de">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm mb-2 opacity-60">Besondere Wünsche (Essen, etc.)</label>
+                    <textarea name="message" class="w-full border-b border-black/10 py-3 focus:outline-none focus:border-black bg-transparent" rows="3"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-[#1a2e2a] text-white py-5 rounded-full text-lg font-semibold mt-6 hover:bg-black transition-all shadow-lg active:scale-95">
+                    Verbindlich anmelden
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center opacity-40 text-sm">
+        &copy; 2024 Wildnis & Sterne Wochenende. Alle Rechte vorbehalten.
+    </footer>
+
+</body>
+</html>
